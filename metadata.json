@@ -1,0 +1,10 @@
+{
+  "name": "Estudio Armónico — Laboratorio de Bajo Eléctrico",
+  "description": "Aplicación web educativa e interactiva para bajo eléctrico de Enrique Labariega Academy con diapasón de 4 y 5 cuerdas, código de 7 colores, patrones sincronizados, batería y metrónomo.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
